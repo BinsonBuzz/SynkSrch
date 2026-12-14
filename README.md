@@ -1,6 +1,7 @@
 # SynkSrch — Silo Federated Search
 
 **SynkSrch** is a lightweight userscript that brings **[Silo](https://siloserver.org/)** cross-server search to **Silo Web**. When you search for a movie or show on your own Silo server, SynkSrch searches your friends' Silo servers in parallel and injects a native **Other Silo Servers** poster row right into your search results—**with zero API keys or server-side plugins required**.
+
 <img width="3072" height="1917" alt="image" src="https://github.com/user-attachments/assets/dbed118b-06cd-471a-a420-ffac05b049a1" />
 
 ---
